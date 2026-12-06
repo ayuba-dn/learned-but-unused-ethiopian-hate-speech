@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+paper_pipeline/data/
+paper_pipeline/results/
+experiments/**/out/
+experiments/**/afrihate_cache/
+experiments/**/afrihate_ft*/
+*.npy
+*.npz
+*.parquet
+*.pdf
+.DS_Store
